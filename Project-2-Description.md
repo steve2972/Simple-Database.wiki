@@ -1,5 +1,3 @@
-# Project 2 Milestone 2
-
 ## Basic Schema
 
 ### Layered Architecture
